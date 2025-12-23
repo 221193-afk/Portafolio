@@ -1,4 +1,25 @@
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
+.header {
+  padding: 20px 60px;
+  background: #3e468b;
+  color: white;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.logo {
+  color: #b4d748;
+  font-weight: bold;
+}
+.btn {
+  background: #b3b900;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
 }
